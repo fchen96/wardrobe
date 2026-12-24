@@ -1,5 +1,7 @@
 # Vestiaire
 
+[Ouvrir le dressing](https://fchen96.github.io/wardrobe/)
+
 Une garde-robe personnelle en français, installable et utilisable hors ligne après le premier chargement. La V0 démarre avec trois chemises et deux pantalons, soit six duos. Les cinq images WebP de départ sont des reconstitutions studio des photos fournies. Le pantalon en double a une fiche unique. Les photos brutes de départ ne sont pas incluses. Les caractéristiques visuelles sont estimées, les tailles et compositions restent à compléter.
 
 ## Utilisation
@@ -16,7 +18,7 @@ Aucun compte applicatif, service payant ou secret. Données et photos ajoutées 
 
 Dans **Réglages** (roue dentée), exporter le ZIP avant de changer d’adresse, de téléphone ou de vider le stockage. Il contient vestiaire.json et le dossier images. Le conserver en lieu sûr, car il n’est pas chiffré. Une restauration remplace les données après validation et confirmation (limite de lecture de 256 Mo décompressés). Utiliser uniquement ses propres archives.
 
-Le dépôt doit rester privé. Le dossier public contient les cinq visuels de départ. Toute personne ayant accès à un déploiement peut les voir, même si le dépôt est privé. Pour un hébergement durable, limiter l’accès au site avant de le mettre en ligne.
+Le dépôt et les cinq visuels studio initiaux sont publics. Les photos que tu ajoutes dans l’application restent sur ton appareil. Garde tes sauvegardes ZIP et tes photos personnelles hors du dépôt. Si tu utilisais une autre adresse, exporte tes données depuis celle-ci avant de restaurer le ZIP sur le site GitHub Pages.
 
 ## Démarrage
 
