@@ -735,10 +735,10 @@ form .outline,
   }
   .heading .actions button {
     flex: 1;
-    font-size: 13px;
+    font-size: 12px;
     min-height: 43px;
     padding: 0 6px;
-    gap: 7px;
+    gap: 5px;
   }
   .toolbar {
     display: flex;
@@ -766,7 +766,7 @@ form .outline,
   }
   .tabs {
     height: 52px;
-    gap: 20px;
+    gap: 14px;
   }
   .tabs small {
     font-size: 11px;
