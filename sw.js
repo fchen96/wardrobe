@@ -1,0 +1,5 @@
+
+const key='vestiaire-1798112080853'
+self.addEventListener('install',e=>e.waitUntil(caches.open(key).then(c=>c.addAll(['./',...["./icon.svg","./icon192.png","./icon512.png","./index.html","./item0.webp","./item1.webp","./item2.webp","./item3.webp","./item4.webp","./manifest.webmanifest","./assets/dm-sans-latin-wght-normal-Xz1IZZA0.woff2","./assets/eb-garamond-latin-wght-normal-CRpggXlh.woff2","./assets/encode-CH58W4Uh.js","./assets/index-DadNsrvx.css","./assets/index-J7BCJ3Ur.js","./assets/webp_enc-BpZvKflB.wasm","./assets/webp_enc-ExiW2mn7.js","./assets/webp_enc_simd-CFvKQ_80.wasm","./assets/webp_enc_simd-CQJmIwHa.js"]]))))
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('vestiaire-')&&k!==key).map(k=>caches.delete(k)))).then(()=>self.clients.claim())))
+self.addEventListener('fetch',e=>{if(e.request.method==='GET'&&e.request.url.startsWith(self.registration.scope))e.respondWith(caches.open(key).then(c=>c.match(e.request,{ignoreSearch:true,ignoreVary:true})).then(r=>r||fetch(e.request)))})
